@@ -1,0 +1,8 @@
+.DS_Store
+*.part
+
+/offline-cache/
+/network-policies/
+/.cka-state/
+/mariadb-deploy.yaml
+Thumbs.db
